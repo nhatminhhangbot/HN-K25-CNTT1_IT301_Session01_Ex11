@@ -12,7 +12,7 @@
 ## 2. Công thức làm tròn xuống đến nghìn đồng
 
 Chỉ dùng phép toán số nguyên:
-$$\text{ket\_qua} = \max\left(1000,\ \left(\frac{\text{price} \times (100 - \text{percent})}{100} \mathbin{//} 1000\right) \times 1000\right)$$
+ket_qua = max(1000, (((price * (100 - percent)) // 100) // 1000) * 1000)
 
 | Giá gốc   | Giảm 15%                      | Sau làm tròn                              |
 | --------- | ----------------------------- | ----------------------------------------- |
